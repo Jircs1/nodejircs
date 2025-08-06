@@ -79,7 +79,7 @@
     "json-parse-even-better-errors": "^3.0.0",
     "libnpmaccess": "^8.0.1",
     "libnpmdiff": "^6.0.3",
-    "libnpmexec": "^7.0.4",
+    "libnpmexec": "^10.1.4",
     "libnpmfund": "^5.0.1",
     "libnpmhook": "^10.0.0",
     "libnpmorg": "^6.0.1",
